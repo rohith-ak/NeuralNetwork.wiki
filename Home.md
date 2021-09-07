@@ -16,7 +16,8 @@ The data set contains information on various signal tests performed:
 1. Parameters: Various measurable signal parameters.
 2. Signal_Quality: Final signal strength or quality
 
-## PROJECT OBJECTIVE :: The need is to build a regressor which can use these parameters to determine the signal strength or quality [as number].
+## PROJECT OBJECTIVE :: 
+The need is to build a regressor which can use these parameters to determine the signal strength or quality [as number].
 
 
 # Project #2 ::
